@@ -69,3 +69,13 @@ details p{
 
 }
 
+summary::before {
+  content: "✩ "; 
+  font-weight: bold;
+}
+
+details[open] summary::before {
+  content: "✮ ";
+}
+
+
